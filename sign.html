@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign in Page</title>
+    <style>
+       *{
+            margin: 0;
+            padding: 0;
+
+        }
+        body{
+            background-image: linear-gradient(181deg,rgba(222, 255, 8, 1) 0%, rgba(0, 212, 255, 1) 0%, rgba(203, 227, 242, 1) 100%, rgba(3, 157, 218, 1) 28%, rgba(9, 9, 121, 1) 100%);
+            width: 100%;
+            height:100vh;
+        }
+        .navbar{
+            width: 98%;
+            height: 20px;
+            display: flex;
+            justify-content: space-between;
+            padding: 20px;
+            <!-- background-color: rgb(171, 216, 103); -->
+            align-items: center;
+
+        }
+        .navlinks {
+            text-decoration: none;
+            list-style: none;
+            display: flex;
+            gap: 20px;
+
+        }
+           .navlinks a {
+            text-decoration: none;
+            color: black;
+            font-size: 15px;
+            font-weight: 800;
+            font-family: Arial, Helvetica, sans-serif; 
+
+        } 
+        .nav {
+            width: 70px;
+            height: 50px;
+            border-radius: 10px;
+        }
+        .container{
+            width: 100%;
+            display: flex;
+            height: 100vh;
+            align-items:center;
+            justify-content:center;
+
+        }
+        form{
+            width:100%;
+            font-size: 20px;
+            border: 1px solid rgb(0, 0, 0);
+            margin: 10px;
+            padding: 20px;
+            border-radius: 12px;
+
+
+        }
+
+   </style>
+</head>
+<body>
+    <nav class="navbar">
+        <img src="logo_org-removebg-preview.png" alt="" style="width: 140px;height:100px; ">
+
+        
+    <ul class="navlinks">
+        <li><a href="index.html">Home </a></li>
+        <li><a href="nav contact.html">Contact us  </a></li>
+        <li><a href="nav about us.html">About us  </a></li>
+        <li><a href="nav services.html">Services  </a></li>
+        
+
+
+    </ul>
+
+
+<div class="button">
+        <button class="nav"> <a href="sign.html">Sign in</a></button>
+         <button class="nav"><a href="login.html">Login</a></button>
+</div>
+
+   </nav>
+   
+   <div class="container">
+   
+
+          <div class="form">
+                <h1 style="text-align: center;">Eat Organic & Stay Healthy!</h1>
+
+             <form>
+                <h1>Sign-In</h1>
+             <label for="">Enter Your Name</label> 
+             <br>
+             <input type="text" id="fname" placeholder="Your Name">
+             <br>
+             <label for="">Mobile No.</label>
+             <br>
+             <input type="text" id="mnumber" placeholder="7532558065">
+             <br>
+             <label for="">Email</label>
+             <br>
+             <input type="email" id="@email" placeholder="abc123@gmail.com">
+             <br>
+            <label for="">Password</label> 
+            <br>
+            <input type="password" id="password" placeholder="password">
+            <br>
+            
+            <input type="checkbox" name="" id="">
+            <p>I agree terms & condition of Organic Farming.</p>
+            <br>
+            <input type="Submit" value="Submit" id="Submit">
+
+
+        </form>    
+    </div>
+  </div>
+ </body>
+</html>
